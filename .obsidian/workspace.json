@@ -1,0 +1,195 @@
+{
+  "main": {
+    "id": "8fb708275b0c1165",
+    "type": "split",
+    "children": [
+      {
+        "id": "83d5eb204397030b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "60e99b6192a09560",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2661630f1a0bcd76",
+    "type": "split",
+    "children": [
+      {
+        "id": "7bb310520f1715d3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9b5ab7644a747fc3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "00e3786f8313d4fa",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "f4c487e233aedad9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "7fc0c7586e3495ab",
+    "type": "split",
+    "children": [
+      {
+        "id": "3d906b51df249992",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "253eb8d40ec8200d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "ccdc03cd1feca824",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки"
+            }
+          },
+          {
+            "id": "822494859b601816",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "dcef2e990606a3de",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "60e99b6192a09560",
+  "lastOpenFiles": [
+    "common_docum_fncts.md",
+    "commandwindoww.md",
+    "commandwindowcallbackw.md",
+    "commandwindowcallback.md",
+    "commandwindow_example.md",
+    "commandwindow.md",
+    "command_context_help.md",
+    "columnnumber.md",
+    "co1726607.md",
+    "co1726548.md",
+    "co1725258.md",
+    "co1725220.md",
+    "cn1743685.md",
+    "cn1732260.md",
+    "cn1731963.md",
+    "cn1724036.md",
+    "cn1712096.md",
+    "cms_window_menu.md",
+    "cms_help_menu.md",
+    "cms_file_menu.md",
+    "cms_editing.md",
+    "cms_3d_doc.md",
+    "cm1919792.md",
+    "cm1878328.md",
+    "cm1826821.md",
+    "cm1819576.md"
+  ]
+}

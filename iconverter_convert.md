@@ -1,0 +1,71 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API интерфейсов. Версия 7](applicate.md) > [Конвертер файлов КОМПАС ](conv.md) > [Интерфейс IСonverter ](iconverter.md) > [IConverter - методы ](iconverter_methods.md) Convert - Запустить процесс конвертации | Scroll [ [ [ ](iconverter_converterparameters.md "К следующему разделу")](iconverter_methods.md "На уровень выше")](iconverter_methods.md "К предыдущему разделу") |
+| --- | --- |
+  
+[Интерфейс...](iconverter.md)
+
+Синтаксис Automation:
+
+long * Convert (BSTR inputFile, BSTR outfile, long command, BOOL showParam);
+
+Синтаксис COM:
+
+HRESULT Convert ([in] BSTR inputFile,
+
+[in] BSTR outfile,
+
+[in] long command,
+
+[in] VARIANT_BOOL showParam,
+
+[out, retval] long* Result);
+
+Входные параметры:
+
+| inputFile | \- имя исходного файла документа, |
+| --- | --- |
+| outfile | \- новое имя файла документа, |
+| command | \- номер команды, |
+| showParam | \- TRUE - выдавать диалог параметров конвертации, FALSE - не выдавать диалог параметров конвертации. |
+  
+Возвращаемое значение:
+
+| 1 | \- в случае успешного завершения, |
+| --- | --- |
+| 0 | \- в случае неудачи. |
+  
+Примечание:
+
+Если имя исходного файла документа не задано, то берется текущий документ. Если новое имя файла документа не задано, то конвертация будет происходить в новый документ системы КОМПАС.
+
+Подразделы:
+
+(отсутствуют)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |

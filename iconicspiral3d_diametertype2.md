@@ -1,0 +1,57 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API интерфейсов. Версия 7](applicate.md) > [Документ 3D ](bc1473974.md) > [Вспомогательные объекты, 3D-кривые и элементы тела ](bc1711351.md) > [3D-кривые и элементы тела ](bc2014000.md) > [Интерфейс IModelObjects ](imodelobjects.md) > [IModelObjects - свойства ](imodelobjects_props.md) > [Интерфейс IConicSpiral3D ](iconicspiral3d.md) > [IConicSpiral3D - свойства ](iconicspiral3d_props.md) DiameterType2 - Способ задания конечного диаметра | Scroll [ [ [ ](iconicspiral3d_heightcorrectiontype.md "К следующему разделу")](iconicspiral3d_props.md "На уровень выше")](iconicspiral3d_diametertype1.md "К предыдущему разделу") |
+| --- | --- |
+  
+[Интерфейс...](iconicspiral3d.md)
+
+Тип данных: из перечисления [ksSpline3DDiameterTypeEnum](ksspline3ddiametertypeenum.md)
+
+Синтаксис Automation:
+
+| DiameterType2 = Object.DiameterType2 | Получить свойство ([* ](1.md)) |
+| --- | --- |
+| Object.DiameterType2 = DiameterType2 | Установить свойство ([* ](1.md)) |
+| DiameterType2 = Object.GetDiameterType2() | Получить свойство ([**](2.md)) |
+| Object.SetDiameterType2( DiameterType2 ) | Установить свойство ([**](2.md)) |
+  
+Синтаксис COM:
+
+| Object.get_DiameterType2( &DiameterType2 ) | Получить свойство |
+| --- | --- |
+| Object.put_DiameterType2( DiameterType2) | Установить свойство |
+  
+Примечание:
+
+Свойство позволяет устанавливать и получать способ задания конечного диаметра спирали.
+
+Подразделы:
+
+(отсутствуют)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |

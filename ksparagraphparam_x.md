@@ -1,0 +1,47 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API интерфейсов. Версия 5](ag57940.md) > [Текстовый документ (Интерфейс ksDocumentTxt) ](ksdocumenttxt.md) > [ksDocumentTxt - методы ](ksdocumenttxt_methods.md) > [Интерфейсы параметров элементов текста ](ck1918891.md) > [Интерфейс ksParagraphParam ](ksparagraphparam.md) > [ksParagraphParam - свойства ](ksparagraphparam_props.md) x, y - Координаты точки привязки текста | Scroll [ [ [ ](ksparagraphparam_methods.md "К следующему разделу")](ksparagraphparam_props.md "На уровень выше")](ksparagraphparam_width.md "К предыдущему разделу") |
+| --- | --- |
+  
+[Интерфейс...](ksparagraphparam.md)
+
+Тип данных: double
+
+Синтаксис Automation:
+
+| x = iParagraphParam.x | Получить свойство ([* ](1.md)) |
+| --- | --- |
+| iParagraphParam.x = x | Установить свойство ([* ](1.md)) |
+| x = iParagraphParam.GetX() | Получить свойство ([**](2.md)) |
+| iParagraphParam.SetX( x ) | Установить свойство ([**](2.md)) |
+  
+Подразделы:
+
+(отсутствуют)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |

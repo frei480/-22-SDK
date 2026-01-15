@@ -1,0 +1,57 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API экспортных функций](export_function.md) > [Функции работы с прикладной библиотекой ](cn1731963.md) > [Функции вывода на экран ](screen_output_fncts_common.md) CommandWindowCallBackW - Прототип функции обратной связи для запроса окна с деревом команд (Unicode ) | Scroll [ [ [ ](cursorcallback.md "К следующему разделу")](screen_output_fncts_common.md "На уровень выше")](commandwindowcallback.md "К предыдущему разделу") |
+| --- | --- |
+  
+Синтаксис:
+
+typedef int ( WINAPI *CommandWindowCallBackW )( int com,
+
+RequestInfoW * info, );
+
+Входные параметры:
+
+| com | \- идентификатор команды из окна команд, |
+| --- | --- |
+| info | \- указатель на область памяти для замены состава команд. |
+  
+Возвращаемое значение:
+
+| 1 | \- если нужно продолжить запрос, |
+| --- | --- |
+| 0 | \- если нужно прекратить запрос. |
+  
+Примечание.
+
+При использовании ANSI следует использовать функцию [CommandWindowCallBack](commandwindowcallback.md).
+
+Подразделы:
+
+(отсутствуют)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |

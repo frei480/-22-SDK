@@ -1,0 +1,39 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API интерфейсов. Версия 7](applicate.md) > [Работа со стилями ](be1729661.md) > [Интерфейс IHatchStyle ](ihatchstyle.md) IHatchStyle -методы | Scroll [ [ [ ](ihatchstyle_addline.md "К следующему разделу")](ihatchstyle.md "На уровень выше")](ihatchstyle_width.md "К предыдущему разделу") |
+| --- | --- |
+  
+Подразделы:
+
+[AddLine - Добавить линию ](ihatchstyle_addline.md)
+
+[ClearLines - Удалить все параметры линий ](ihatchstyle_clearlines.md)
+
+[DeleteLine - Удалить параметры линии по индексу ](ihatchstyle_deleteline.md)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |

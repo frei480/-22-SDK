@@ -1,0 +1,54 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API интерфейсов. Версия 7](applicate.md) > [Сервисные функции ](service.md) > [Зоны ](cu1735335.md) > [Интерфейс IZonesManager ](izonesmanager.md) > [IZonesManager - свойства ](izonesmanager_propers.md) ZonesDivisionCount - Количество объектов Разбиение зоны | Scroll [ [ [ ](izonesmanager_zonestree.md "К следующему разделу")](izonesmanager_propers.md "На уровень выше")](izonesmanager_zonedivision.md "К предыдущему разделу") |
+| --- | --- |
+  
+[Интерфейс...](izonesmanager.md)
+
+Тип данных: long
+
+Синтаксис Automation:
+
+| ZonesDivisionCount = Object.ZonesDivisionCount | Получить свойство ([* ](1.md)) |
+| --- | --- |
+| ZonesDivisionCount = Object.GetZonesDivisionCount() | Получить свойство ([**](2.md)) |
+  
+Синтаксис COM:
+
+| Object.get_ZonesDivisionCount( &ZonesDivisionCount ) | Получить свойство |
+| --- | --- |
+  
+Примечание:
+
+Свойство доступно только для чтения.
+
+Подразделы:
+
+(отсутствуют)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |

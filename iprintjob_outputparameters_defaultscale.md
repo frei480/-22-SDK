@@ -1,0 +1,59 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API интерфейсов. Версия 7](applicate.md) > [Печать ](bh1473974.md) > [Интерфейс IPrintJob_OutputParameters ](iprintjob_outputparameters.md) > [IPrintJob_OutputParameters - свойства ](iprintjob_outputparameters_props.md) DefaultScale - Масштаб листов по умолчанию | Scroll [ [ [ ](iprintjob_outputparameters_hooking.md "К следующему разделу")](iprintjob_outputparameters_props.md "На уровень выше")](iprintjob_outputparameters_color.md "К предыдущему разделу") |
+| --- | --- |
+  
+[Интерфейс...](iprintjob_outputparameters.md)
+
+Тип данных: double
+
+Синтаксис Automation:
+
+| DefaultScale = Object.DefaultScale | Получить свойство ([* ](1.md)) |
+| --- | --- |
+| Object.DefaultScale = DefaultScale | Установить свойство ([* ](1.md)) |
+| DefaultScale = Object.GetDefaultScale() | Получить свойство ([**](2.md)) |
+| Object.SetDefaultScale( DefaultScale ) | Установить свойство ([**](2.md)) |
+  
+Синтаксис COM:
+
+| Object.get_DefaultScale( &DefaultScale ) | Получить свойство |
+| --- | --- |
+| Object.put_DefaultScale( DefaultScale ) | Установить свойство |
+  
+Примечание:
+
+1\. Свойство позволяет устанавливать и получать масштаб листов по умолчанию.
+
+2\. Если задаваемое значение находится вне диапазона (1e-006 : 1e+006), то его значение корректируется к ближайшему (минимальному или максимальному) значению.
+
+Подразделы:
+
+(отсутствуют)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |

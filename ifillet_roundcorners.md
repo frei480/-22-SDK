@@ -1,0 +1,53 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API интерфейсов. Версия 7](applicate.md) > [Документ 3D ](bc1473974.md) > [Операции, массивы, эскизы, точки ](bc2278808.md) > [Операции ](bc2279073.md) > [Интерфейс IFillet ](ifillet.md) > [IFillet - свойства ](ifillet_propers.md) RoundCorners - Обход углов | Scroll [ [ [ ](ifillet_saveedge.md "К следующему разделу")](ifillet_propers.md "На уровень выше")](ifillet_radius2.md "К предыдущему разделу") |
+| --- | --- |
+  
+[Интерфейс...](ifillet.md)
+
+Тип данных: BOOL
+
+Синтаксис Automation:
+
+| RoundCorners = Object.RoundCorners | Получить свойство ([* ](1.md)) |
+| --- | --- |
+| Object.RoundCorners = RoundCorners | Установить свойство ([* ](1.md)) |
+| RoundCorners = Object.GetRoundCorners() | Получить свойство ([**](2.md)) |
+| Object.SetRoundCorners( RoundCorners ) | Установить свойство ([**](2.md)) |
+  
+Синтаксис COM:
+
+| Object.get_RoundCorners( &RoundCorners ) | Получить свойство |
+| --- | --- |
+| Object.put_RoundCorners( RoundCorners ) | Установить свойство |
+  
+Подразделы:
+
+(отсутствуют)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |

@@ -1,0 +1,53 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API интерфейсов. Версия 7](applicate.md) > [Документ 3D ](bc1473974.md) > [Компоненты ](bc2609111.md) > [Интерфейс IMateConstraint3D ](imateconstraint3d.md) > [IMateConstraint3D - методы ](imateconstraint3d_methods.md) > [Интерфейс IMate3DCamGear ](imate3dcamgear.md) > [IMate3DCamGear - свойства ](imate3dcamgear_propers.md) Trajectory - Траектория перемещения толкателя | Scroll [ [ [ ](imate3dtransmission.md "К следующему разделу")](imate3dcamgear_propers.md "На уровень выше")](imate3dcamgear_rotationaxis.md "К предыдущему разделу") |
+| --- | --- |
+  
+[Интерфейс...](imate3dcamgear.md)
+
+Тип данных: Указатель на интерфейс [IModelObject](imodelobject.md)
+
+Синтаксис Automation:
+
+| Trajectory = Object.Trajectory | Получить свойство ([* ](1.md)) |
+| --- | --- |
+| Object.Trajectory = Trajectory | Установить свойство ([* ](1.md)) |
+| Trajectory = Object.GetTrajectory() | Получить свойство ([**](2.md)) |
+| Object.SetTrajectory( Trajectory ) | Установить свойство ([**](2.md)) |
+  
+Синтаксис COM:
+
+| Object.get_Trajectory( &Trajectory ) | Получить свойство |
+| --- | --- |
+| Object.put_Trajectory( Trajectory ) | Установить свойство |
+  
+Подразделы:
+
+(отсутствуют)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |

@@ -1,0 +1,55 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API интерфейсов. Версия 5](ag57940.md) > [Документ - модель (Интерфейсы - ksDocument3D, IDocument3D ) ](ksdocument3d.md) > [Менеджер выбора (подсветки) объектов (Интерфейсы ksChooseMng, IChooseMng) ](kschoosemng.md) > [IChooseMng- методы ](kschoosemng_methods.md) GetObjectType - Получить тип выделенного (подсвеченного) объекта по индексу | Scroll [ [ [ ](kschoosemng_ischoosen.md "К следующему разделу")](kschoosemng_methods.md "На уровень выше")](kschoosemng_getobjectbyindex.md "К предыдущему разделу") |
+| --- | --- |
+  
+[Интерфейс...](kschoosemng.md)
+
+Синтаксис Automation:
+
+long GetObjectType (long index);
+
+Синтаксис COM:
+
+int GetObjectType (int index);
+
+Входной параметр:
+
+| index | \- индекс выделенного (подсвеченного) объекта. |
+| --- | --- |
+  
+Возвращаемое значение:
+
+|  | \- тип выделенного (подсвеченного) объекта [Obj3dType](obj3dtype.md). |
+| --- | --- |
+  
+Подразделы:
+
+(отсутствуют)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |

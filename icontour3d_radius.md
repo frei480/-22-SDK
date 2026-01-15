@@ -1,0 +1,53 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API интерфейсов. Версия 7](applicate.md) > [Документ 3D ](bc1473974.md) > [Вспомогательные объекты, 3D-кривые и элементы тела ](bc1711351.md) > [3D-кривые и элементы тела ](bc2014000.md) > [Интерфейс IModelObjects ](imodelobjects.md) > [IModelObjects - свойства ](imodelobjects_props.md) > [Интерфейс IContour3D ](icontour3d.md) > [IContour3D - свойства ](icontour3d_props.md) Radius - Радиус скругления | Scroll [ [ [ ](icontour3d_varradius.md "К следующему разделу")](icontour3d_props.md "На уровень выше")](icontour3d_pointscount.md "К предыдущему разделу") |
+| --- | --- |
+  
+[Интерфейс...](icontour3d.md)
+
+Тип данных: double
+
+Синтаксис Automation:
+
+| Radius = Object.Radius | Получить свойство ([* ](1.md)) |
+| --- | --- |
+| Object.Radius = Radius | Установить свойство ([* ](1.md)) |
+| Radius = Object.GetRadius() | Получить свойство ([**](2.md)) |
+| Object.SetRadius( Radius ) | Установить свойство ([**](2.md)) |
+  
+Синтаксис COM:
+
+| Object.get_Radius( &Radius ) | Получить свойство |
+| --- | --- |
+| Object.put_Radius( Radius ) | Установить свойство |
+  
+Подразделы:
+
+(отсутствуют)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |

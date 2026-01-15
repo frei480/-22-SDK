@@ -1,0 +1,56 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API интерфейсов. Версия 7](applicate.md) > [Интерфейсы событий ](sobutiy.md) > [Интерфейс IProcess3DManipulatorsNotify\ksProcess3DManipulatorsNotify ](ksprocess3dmanipulatorsnotify.md) > [ksProcess3DManipulatorsNotify - методы ](ksprocess3dmanipulatorsnotify_methods.md) DestroyManipulatorEdit - Удаление редактора для ввода значения, управляющего положением манипулятора | Scroll [ [ [ ](ksprocess3dmanipulatorsnotify_changemanipulatorvalue.md "К следующему разделу")](ksprocess3dmanipulatorsnotify_methods.md "На уровень выше")](ksprocess3dmanipulatorsnotify_createmanipulatoredit.md "К предыдущему разделу") |
+| --- | --- |
+  
+[Интерфейс...](ksprocess3dmanipulatorsnotify.md)
+
+Синтаксис Automation:
+
+BOOL DestroyManipulatorEdit ( long ManipulatorId );
+
+Синтаксис COM :
+
+BOOL DestroyManipulatorEdit ( long ManipulatorId );
+
+Возвращаемое значение:
+
+| TRUE | \- если библиотека обработала событие, |
+| --- | --- |
+| FALSE | \- библиотека не обработала событие, требуется использовать встроенную обработку событий манипулятора. |
+  
+Входные параметры:
+
+| ManipulatorId | \- идентификатор манипулятора. |
+| --- | --- |
+  
+Подразделы:
+
+(отсутствуют)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |

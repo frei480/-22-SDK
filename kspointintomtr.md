@@ -1,0 +1,59 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API экспортных функций](export_function.md) > [Функции работы с графическим документом ](cm1726661.md) > [Вспомогательные построения ](cm1726712.md) > [Математические функции ](math_fncts_common.md) ksPointIntoMtr - Пересчитать координаты точки из СК вида в локальную СК | Scroll [ [ [ ](kspointsoncurve.md "К следующему разделу")](math_fncts_common.md "На уровень выше")](kspointfrommtr.md "К предыдущему разделу") |
+| --- | --- |
+  
+[Пример...](kspointintomtr_example.md)
+
+Аналог данной функции при использовании Automation - метод [ksDocument2D::ksPointIntoMtr](ksdocument2d_kspointintomtr.md).
+
+Синтаксис:
+
+int ksPointIntoMtr (double x, double y, double *xn, double *yn);
+
+Входные параметры:
+
+| x, y | \- координаты точки в системе координат вида. |
+| --- | --- |
+  
+Выходные параметры:
+
+| xn, yn | \- координаты точки в локальной СК. |
+| --- | --- |
+  
+Возвращаемое значение:
+
+| 1 | \- в случае успешного завершения, |
+| --- | --- |
+| 0 | \- в случае неудачи. |
+  
+Подразделы:
+
+(отсутствуют)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |

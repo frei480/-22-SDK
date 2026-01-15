@@ -1,0 +1,47 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API интерфейсов. Версия 5](ag57940.md) > [Графический документ (Интерфейсы - ksDocument2D и IDocument2D) ](ksdocument2d.md) > [Интерфейсы параметров размеров ](cf1713887.md) > [Линейные размеры ](cf1760627.md) > [Привязка размера с обрывом (Интерфейс ksLBreakDimSource) ](kslbreakdimsource.md) > [ksLBreakDimSource - свойства ](kslbreakdimsource_props.md) x3, y3 - Координаты точки на размерной линии | Scroll [ [ [ ](cf1762168.md "К следующему разделу")](kslbreakdimsource_props.md "На уровень выше")](kslbreakdimsource_x2.md "К предыдущему разделу") |
+| --- | --- |
+  
+[Интерфейс..](kslbreakdimsource.md)
+
+Тип данных:double.
+
+Синтаксис Automation:
+
+| x3 = iLBreakDimSource.x3 | Получить свойство ([* ](1.md)) |
+| --- | --- |
+| iLBreakDimSource.x3 = x3 | Установить свойство ([* ](1.md)) |
+| x3 = iLBreakDimSource.GetX3() | Получить свойство ([**](2.md)) |
+| iLBreakDimSource.SetX3( x3 ) | Установить свойство ([**](2.md)) |
+  
+Подразделы:
+
+(отсутствуют)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |

@@ -1,0 +1,57 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API интерфейсов. Версия 7](applicate.md) > [Документ 2D ](bb2325661.md) > [Таблица ](bb3106514.md) > [Интерфейс ICellFormat ](icellformat.md) > [ICellFormat - свойства ](icellformat_props.md) SpaceAfter - Отступ снизу | Scroll [ [ [ ](icellformat_spacebefore.md "К следующему разделу")](icellformat_props.md "На уровень выше")](icellformat_rightedge.md "К предыдущему разделу") |
+| --- | --- |
+  
+[Интерфейс...](icellformat.md)
+
+Тип данных: double
+
+Синтаксис Automation:
+
+| SpaceAfter = Object.SpaceAfter | Получить свойство([* ](1.md)) |
+| --- | --- |
+| Object.SpaceAfter = SpaceAfter | Установить свойство ([* ](1.md)) |
+| SpaceAfter = Object.GetSpaceAfter( ) | Получить свойство ([**](2.md)) |
+| Object.SetSpaceAfter( SpaceAfter ) | Установить свойство ([**](2.md)) |
+  
+Синтаксис COM:
+
+| Object.get_SpaceAfter( &SpaceAfter ) | Получить свойство |
+| --- | --- |
+| Object.put_SpaceAfter( SpaceAfter ) | Установить свойство |
+  
+Примечание:
+
+Свойство позволяет устанавливать и получать величину отступа снизу.
+
+Подразделы:
+
+(отсутствуют)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |

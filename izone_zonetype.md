@@ -1,0 +1,53 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API интерфейсов. Версия 7](applicate.md) > [Сервисные функции ](service.md) > [Зоны ](cu1735335.md) > [Интерфейс IZone ](izone.md) > [IZone - свойства ](zonetype_propers.md) ZoneType - Способ создания зоны | Scroll [ [ [ ](izone_parameters.md "К следующему разделу")](zonetype_propers.md "На уровень выше")](zonetype_propers.md "К предыдущему разделу") |
+| --- | --- |
+  
+[Интерфейс...](izone.md)
+
+Тип данных: из перечисления [ksZoneTypeEnum](kszonetypeenum.md)
+
+Синтаксис Automation:
+
+| ZoneType = Object.ZoneType | Получить свойство ([* ](1.md)) |
+| --- | --- |
+| Object.ZoneType = ZoneType | Установить свойство ([* ](1.md)) |
+| ZoneType = Object.GetZoneType() | Получить свойство ([**](2.md)) |
+| Object.SetZoneType( ZoneType ) | Установить свойство ([**](2.md)) |
+  
+Синтаксис COM:
+
+| Object.get_ZoneType( &ZoneType ) | Получить свойство |
+| --- | --- |
+| Object.put_ZoneType( ZoneType ) | Установить свойство |
+  
+Подразделы:
+
+(отсутствуют)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |

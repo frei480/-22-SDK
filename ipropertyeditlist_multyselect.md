@@ -1,0 +1,53 @@
+﻿
+
+## Please enable JavaScript to view this site.
+
+# Справочная система SDK КОМПАС-3D
+
+  * [Поделиться](javascript:hmWebHelp.closeTopNav\(\); "Share this Topic")
+  * [Сайт АСКОН](https://ascon.ru/ "Сайт АСКОН")
+  * КОМПАС-3D
+    * [Видео](https://kompas.ru/publications/video "Видео")
+    * [Статьи](https://kompas.ru/publications/articles/ "Статьи")
+  * Ресурсы
+    * [Форум](https://forum.ascon.ru/ "Форум пользователей")
+    * [Поддержка](https://support.ascon.ru/request/ "Служба поддержки")
+    * [ВКонтакте](https://vk.com/kompas_home "КОМПАС-3D ВКонтакте")
+  * 
+
+
+| [API интерфейсов. Версия 7](applicate.md) > [Приложение ](ap1782828.md) > [Работа с Панелью свойств ](ap2037561.md) > [Интерфейс IPropertyControl ](ipropertycontrol.md) > [IPropertyControl - свойства ](ipropertycontrol_props.md) > [Интерфейс IPropertyEditList ](ipropertyeditlist.md) > [IPropertyEditList - свойства ](ipropertyeditlist_props.md) MultySelect - Возможность множественного выделения | Scroll [ [ [ ](ipropertyeditlist_sort.md "К следующему разделу")](ipropertyeditlist_props.md "На уровень выше")](ipropertyeditlist_listtype.md "К предыдущему разделу") |
+| --- | --- |
+  
+[Интерфейс...](ipropertyeditlist.md)
+
+Тип данных: BOOL
+
+Синтаксис Automation:
+
+| BOOL MultySelect = iObject.MultySelect | Получить свойство ([* ](1.md)) |
+| --- | --- |
+| iObject.MultySelect = MultySelect | Установить свойство ([* ](1.md)) |
+| BOOL MultySelect = iObject.GetMultySelect() | Получить свойство([**](2.md)) |
+| iObject.SetMultySelect (MultySelect) | Установить свойство ([**](2.md)) |
+  
+Синтаксис COM:
+
+| iObject->get_MultySelect (&MultySelect) | Получить свойство |
+| --- | --- |
+| iObject->put_MultySelect (MultySelect) | Установить свойство |
+  
+Подразделы:
+
+(отсутствуют)
+
+© ООО «АСКОН-Системы проектирования», 2024. Все права защищены. | Единая телефонная линия: 8-800-700-00-78
+
+  * СодержаниеСодержане
+  * Указатель
+  * Поиск
+
+
+
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
